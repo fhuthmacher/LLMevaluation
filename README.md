@@ -8,4 +8,4 @@ A financial analyst wants to use financial statements (balance sheets, income st
 
 To deploy a Amazon SageMaker Domain along with the source code of this repository, log into your AWS Managagement Console and launch the CloudFormation stack below.
 <br>
-[![Launch CloudFormation Stack](https://felixh-github.s3.amazonaws.com/misc_public/launchstack.png)](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=LLMevaluation&templateURL=https://felixh-github.s3.amazonaws.com/misc_public/LLMevaluation.yml)
+[![Launch CloudFormation Stack](https://felixh-github.s3.amazonaws.com/misc_public/launchstack.png)](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=LLMevaluation&templateURL=https://felixh-github.s3.amazonaws.com/misc_public/LLMevaluation-python3.9.yml)
